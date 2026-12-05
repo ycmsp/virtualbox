@@ -1,16 +1,16 @@
 # virtualbox
 VirtualBox virtualization detection bypass and custom development
 
-目前已经全部开发完成,新功能正在加入:VNC,dx9,更多传感器的模拟
-整体来说这个项目没有太大的问题,过检测比vmware强不少,:已实现的功能:
-主要问题在于:新版本7.X移除了dx9的3D硬件加速,尝试了各种方法,还是不完美,最终渲染出了画面,声音,但是闪屏
-
 
 官网:https://soft.jiasu7.top
 
 Chat-Online:https://pan.jiasu7.top/u/1
 
-1:支持DX11.1 3D加速,完整去虚拟化,  DirectX9(有bug)
+QQ：137879654，QQ群：1061911185
+
+Email:137879654@qq.com
+
+1:支持DX9 11.1 3D加速,完整去虚拟化
 
 2:支持仿真显示器,最高支持240HZ刷新率
 
@@ -32,6 +32,14 @@ Chat-Online:https://pan.jiasu7.top/u/1
 
 11:批量克隆
 
-12:opengl4.6(有BUG)
+12:opengl4.6
+
+13:大幅提升了显卡的性能,修复了驱动中的部分错误,显卡驱动内置调试模式,可动态分析游戏报错崩溃
+
+14:增加了VNC远程
+
+15:增加了内存穿透
+
+16:批量开关机
 
 <img width="1239" height="922" alt="222" src="https://github.com/user-attachments/assets/64b8b639-0560-4734-aaa4-025242c84f3d" />

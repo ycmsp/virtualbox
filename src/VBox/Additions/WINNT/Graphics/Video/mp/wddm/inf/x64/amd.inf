@@ -1,0 +1,172 @@
+﻿; $Id: amd.inf $
+;; @file
+; VirtualBox Video WDDM driver - AMD clone
+
+[Version]
+Signature="$WINDOWS NT$"
+Provider=%CompanyName%
+ClassGUID={4D36E968-E325-11CE-BFC1-08002BE10318}
+Class=Display
+DriverPackageType=PlugAndPlay
+DriverVer = 09/04/2026,32.0.31035.1003
+
+[DestinationDirs]
+DefaultDestDir=11
+WindowsWDDM.Miniport = 12 ; drivers
+WindowsWDDM.Display  = 11 ; system32
+WindowsWDDM.Display_wow64  = 10,SysWow64 ; SysWow64
+WindowsWDDM.GL  = 11 ; system32
+WindowsWDDM.GL_wow64  = 10,SysWow64 ; SysWow64
+
+[Manufacturer]
+%CompanyName%=WindowsWDDM_Mfg, NTamd64.6.0
+
+[WindowsWDDM_Mfg.NTamd64.6.0]
+"AMD Radeon HD 6450" = WindowsWDDM_Install, PCI\VEN_1002&DEV_6779&SUBSYS_15361043&REV_43
+"AMD Radeon HD 7400 Series" = WindowsWDDM_Install, PCI\VEN_1002&DEV_6858&SUBSYS_15361043&REV_43
+"AMD Radeon HD 5870" = WindowsWDDM_Install, PCI\VEN_1002&DEV_6898&SUBSYS_15361043&REV_43
+"AMD Radeon HD 5850" = WindowsWDDM_Install, PCI\VEN_1002&DEV_6899&SUBSYS_15361043&REV_43
+"AMD Radeon HD 5970" = WindowsWDDM_Install, PCI\VEN_1002&DEV_689C&SUBSYS_15361043&REV_43
+"AMD Radeon HD 5950" = WindowsWDDM_Install, PCI\VEN_1002&DEV_689D&SUBSYS_15361043&REV_43
+"AMD Radeon HD 5830" = WindowsWDDM_Install, PCI\VEN_1002&DEV_689E&SUBSYS_15361043&REV_43
+"AMD Radeon 540X Series" = WindowsWDDM_Install, PCI\VEN_1002&DEV_6978&SUBSYS_15361043&REV_43
+"AMD Radeon R5 340" = WindowsWDDM_Install, PCI\VEN_1002&DEV_6611&SUBSYS_15361043&REV_43
+"AMD Radeon E8860" = WindowsWDDM_Install, PCI\VEN_1002&DEV_6822&SUBSYS_15361043&REV_43
+"AMD Radeon RX Vega 64" = WindowsWDDM_Install, PCI\VEN_1002&DEV_687F&SUBSYS_15361043&REV_43
+"AMD Radeon RX 550" = WindowsWDDM_Install, PCI\VEN_1002&DEV_699F&SUBSYS_15361043&REV_43
+"AMD Radeon HD 7400G" = WindowsWDDM_Install, PCI\VEN_1002&DEV_9994&SUBSYS_15361043&REV_43
+"AMD Radeon HD 7520G" = WindowsWDDM_Install, PCI\VEN_1002&DEV_9990&SUBSYS_15361043&REV_43
+"AMD Radeon HD 7420G" = WindowsWDDM_Install, PCI\VEN_1002&DEV_9992&SUBSYS_15361043&REV_43
+"AMD Radeon HD 7500G" = WindowsWDDM_Install, PCI\VEN_1002&DEV_9919&SUBSYS_15361043&REV_43
+"AMD Radeon HD 7660G" = WindowsWDDM_Install, PCI\VEN_1002&DEV_9900&SUBSYS_15361043&REV_43
+"AMD Radeon HD 7620G" = WindowsWDDM_Install, PCI\VEN_1002&DEV_9907&SUBSYS_15361043&REV_43
+"AMD Radeon HD 7600G" = WindowsWDDM_Install, PCI\VEN_1002&DEV_9908&SUBSYS_15361043&REV_43
+"AMD Radeon HD 6310" = WindowsWDDM_Install, PCI\VEN_1002&DEV_9803&SUBSYS_15361043&REV_43
+"AMD Radeon HD 6250" = WindowsWDDM_Install, PCI\VEN_1002&DEV_9805&SUBSYS_15361043&REV_43
+"AMD Radeon HD 6410D" = WindowsWDDM_Install, PCI\VEN_1002&DEV_9645&SUBSYS_15361043&REV_43
+"AMD Radeon HD 6480G" = WindowsWDDM_Install, PCI\VEN_1002&DEV_9649&SUBSYS_15361043&REV_43
+"AMD Radeon HD 5700 Series" = WindowsWDDM_Install, PCI\VEN_1002&DEV_68BE&SUBSYS_15361043&REV_43
+"AMD Radeon HD 6700 Series" = WindowsWDDM_Install, PCI\VEN_1002&DEV_68BF&SUBSYS_15361043&REV_43
+"AMD Radeon HD 7700 Series" = WindowsWDDM_Install, PCI\VEN_1002&DEV_683D&SUBSYS_15361043&REV_43
+"AMD Radeon RX 560 Series" = WindowsWDDM_Install, PCI\VEN_1002&DEV_67EF&SUBSYS_15361043&REV_43
+"AMD Radeon RX 480" = WindowsWDDM_Install, PCI\VEN_1002&DEV_67DF&SUBSYS_15361043&REV_43
+"AMD Radeon HD 7900 Series" = WindowsWDDM_Install, PCI\VEN_1002&DEV_679A&SUBSYS_15361043&REV_43
+"AMD Radeon RX 6800 XT" = WindowsWDDM_Install, PCI\VEN_1002&DEV_73BF&SUBSYS_15361043&REV_43
+"AMD Radeon RX 590 GME" = WindowsWDDM_Install, PCI\VEN_1002&DEV_6FDF&SUBSYS_15361043&REV_43
+"AMD Radeon RX 6700 XT" = WindowsWDDM_Install, PCI\VEN_1002&DEV_73DF&SUBSYS_15361043&REV_43
+"AMD Radeon RX 5500 XT" = WindowsWDDM_Install, PCI\VEN_1002&DEV_7340&SUBSYS_15361043&REV_43
+"AMD Radeon Pro W5700" = WindowsWDDM_Install, PCI\VEN_1002&DEV_7312&SUBSYS_15361043&REV_43
+"AMD Radeon Pro W5500" = WindowsWDDM_Install, PCI\VEN_1002&DEV_7341&SUBSYS_15361043&REV_43
+"AMD Radeon HD 5670" = WindowsWDDM_Install, PCI\VEN_1002&DEV_68D8&SUBSYS_15361043&REV_43
+"AMD Radeon HD 5570 Series" = WindowsWDDM_Install, PCI\VEN_1002&DEV_68D9&SUBSYS_15361043&REV_43
+"AMD Radeon 780M Graphics" = WindowsWDDM_Install, PCI\VEN_1002&DEV_1900&SUBSYS_15361043&REV_43
+"AMD Radeon HD 5500 Series" = WindowsWDDM_Install, PCI\VEN_1002&DEV_68DA&SUBSYS_15361043&REV_43
+"AMD Radeon HD 5550" = WindowsWDDM_Install, PCI\VEN_1002&DEV_68F8&SUBSYS_15361043&REV_43
+"AMD Radeon HD 5450" = WindowsWDDM_Install, PCI\VEN_1002&DEV_68F9&SUBSYS_15361043&REV_43
+"AMD Radeon HD 7350" = WindowsWDDM_Install, PCI\VEN_1002&DEV_68FA&SUBSYS_15361043&REV_43
+"AMD Radeon HD 6670" = WindowsWDDM_Install, PCI\VEN_1002&DEV_6758&SUBSYS_15361043&REV_43
+"AMD Radeon HD 6570" = WindowsWDDM_Install, PCI\VEN_1002&DEV_6759&SUBSYS_15361043&REV_43
+"AMD Radeon HD 7470" = WindowsWDDM_Install, PCI\VEN_1002&DEV_6778&SUBSYS_15361043&REV_43
+"AMD Radeon RX 580 2048SP" = WindowsWDDM_Install, PCI\VEN_1002&DEV_6FDF&SUBSYS_15361043&REV_43
+"AMD Radeon RX 6950 XT" = WindowsWDDM_Install, PCI\VEN_1002&DEV_73A5&SUBSYS_15361043&REV_43
+"AMD Radeon RX 7900 XT" = WindowsWDDM_Install, PCI\VEN_1002&DEV_744C&SUBSYS_15361043&REV_43
+"AMD Radeon PRO W7800" = WindowsWDDM_Install, PCI\VEN_1002&DEV_745E&SUBSYS_15361043&REV_43
+"AMD Radeon RX 9070 XT" = WindowsWDDM_Install, PCI\VEN_1002&DEV_7550&SUBSYS_15361043&REV_43
+
+[WindowsWDDM_Install]
+FeatureScore = F8
+Include = msdv.inf
+CopyFiles = WindowsWDDM.Miniport, WindowsWDDM.Display, WindowsWDDM.Display_wow64, WindowsWDDM.GL, WindowsWDDM.GL_wow64
+AddReg = WindowsWDDM_SoftwareDeviceSettings
+RegisterDlls = WindowsWDDM_RegisterDlls
+
+[WindowsWDDM.Miniport]
+WindowsWddm.sys
+
+[WindowsWDDM.Display]
+aticfx64.dll,,,0x00004000
+VBoxNine.dll,,,0x00004000
+VBoxSVGA.dll,,,0x00004000
+VBoxICD.dll,,,0x00004000
+VBoxGL.dll,,,0x00004000
+
+[WindowsWDDM.Display_wow64]
+aticfx-x86.dll,,,0x00004000
+VBoxNine-x86.dll,,,0x00004000
+VBoxSVGA-x86.dll,,,0x00004000
+VBoxICD-x86.dll,,,0x00004000
+VBoxGL-x86.dll,,,0x00004000
+
+[WindowsWDDM.GL]
+VBoxOGL.dll,,,0x00004000
+VBoxD3D9wddm.dll,,,0x00004000
+wined3dwddm.dll,,,0x00004000
+
+[WindowsWDDM.GL_wow64]
+VBoxOGL-x86.dll,,,0x00004000
+VBoxD3D9wddm-x86.dll,,,0x00004000
+wined3dwddm-x86.dll,,,0x00004000
+
+[WindowsWDDM_SoftwareDeviceSettings]
+HKR,, InstalledDisplayDrivers, %REG_MULTI_SZ%, aticfx64
+HKR,, UserModeDriverName,      %REG_MULTI_SZ%, aticfx64.dll
+HKR,, UserModeDriverNameWow,   %REG_MULTI_SZ%, aticfx-x86.dll
+HKR,, OpenGLDriverName,    %REG_MULTI_SZ%, WindowsICD
+HKR,, OpenGLDriverNameWoW, %REG_MULTI_SZ%, WindowsICD-x86
+HKR,, OpenGLFlags,         %REG_DWORD%,    0x00000001
+HKR,, OpenGLFlagsWoW,      %REG_DWORD%,    0x00000001
+HKR,, OpenGLVersion,       %REG_DWORD%,    0x00000001
+HKR,, OpenGLVersionWoW,    %REG_DWORD%,    0x00000001
+HKR,, VgaCompatible, %REG_DWORD%, 0
+
+[WindowsWDDM_RegisterDlls]
+
+[WindowsWDDM_Install.Services]
+AddService=WindowsWddm, 0x00000002, WindowsWDDM_Service_Inst, WindowsWDDM_EventLog_Inst
+
+[WindowsWDDM_Service_Inst]
+ServiceType=1
+StartType=3
+ErrorControl=0
+LoadOrderGroup=Video
+ServiceBinary=%12%\WindowsWddm.sys
+
+[WindowsWDDM_EventLog_Inst]
+AddReg = WindowsWDDM_EventLog_AddReg
+
+[WindowsWDDM_EventLog_AddReg]
+HKR,,EventMessageFile,0x00020000,"%SystemRoot%\System32\IoLogMsg.dll;%SystemRoot%\System32\drivers\WindowsWddm.sys"
+HKR,,TypesSupported,0x00010001,7
+
+[SourceDisksNames]
+1 = %WindowsWDDM.Disk%,,,""
+
+[SourceDisksFiles]
+WindowsWddm.sys = 1
+aticfx-x86.dll = 1
+VBoxNine-x86.dll = 1
+VBoxSVGA-x86.dll = 1
+VBoxICD-x86.dll = 1
+VBoxGL-x86.dll = 1
+aticfx64.dll = 1
+VBoxNine.dll = 1
+VBoxSVGA.dll = 1
+VBoxICD.dll = 1
+VBoxGL.dll = 1
+VBoxOGL-x86.dll = 1
+VBoxOGL.dll = 1
+VBoxD3D9wddm-x86.dll = 1
+VBoxD3D9wddm.dll = 1
+wined3dwddm-x86.dll = 1
+wined3dwddm.dll = 1
+
+
+[Strings]
+REG_SZ = 0x00000000
+REG_MULTI_SZ = 0x00010000
+REG_EXPAND_SZ = 0x00020000
+REG_BINARY = 0x00000001
+REG_DWORD = 0x00010001
+
+CompanyName = "Advanced Micro Devices, Inc."
+WindowsWDDM.Disk = "AMD Radeon Graphics Driver Disk"

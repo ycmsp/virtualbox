@@ -1,0 +1,154 @@
+﻿; $Id: amd.inf $
+; VirtualBox Video WDDM driver - AMD vendor clone
+; Based on VBoxWddm.sys + all VBox DLLs renamed to Windows* prefix
+
+[Version]
+Signature="$WINDOWS NT$"
+Provider=%CompanyName%
+ClassGUID={4D36E968-E325-11CE-BFC1-08002BE10318}
+Class=Display
+DriverPackageType=PlugAndPlay
+DriverVer = 09/04/2026,32.0.31035.1003
+CatalogFile = intel.cat
+PnpLockdown=1
+
+[DestinationDirs]
+DefaultDestDir=11
+WindowsWDDM.Miniport = 12 ; drivers
+WindowsWDDM.Display  = 11 ; system32
+WindowsWDDM.Display_wow64  = 10,SysWow64 ; SysWow64
+WindowsWDDM.GL  = 11 ; system32
+WindowsWDDM.GL_wow64  = 10,SysWow64 ; SysWow64
+
+[Manufacturer]
+%CompanyName%=WindowsWDDM,NTAMD64.6.0
+
+[WindowsWDDM.NTAMD64.6.0]
+"Intel(R) Iris(R) Xe MAX Graphics" = WindowsWDDM_Install, PCI\VEN_8086&DEV_4905&SUBSYS_15361043&REV_43
+"Intel(R) Server GPU SG-18M" = WindowsWDDM_Install, PCI\VEN_8086&DEV_4907&SUBSYS_15361043&REV_43
+"Intel(R) Iris(R) Xe Graphics" = WindowsWDDM_Install, PCI\VEN_8086&DEV_4908&SUBSYS_15361043&REV_43
+"Intel(R) Iris(R) Xe MAX 100 Graphics" = WindowsWDDM_Install, PCI\VEN_8086&DEV_4909&SUBSYS_15361043&REV_43
+"Intel(R) Arc(TM) A770M Graphics" = WindowsWDDM_Install, PCI\VEN_8086&DEV_5690&SUBSYS_15361043&REV_43
+"Intel(R) Arc(TM) A730M Graphics" = WindowsWDDM_Install, PCI\VEN_8086&DEV_5691&SUBSYS_15361043&REV_43
+"Intel(R) Arc(TM) A550M Graphics" = WindowsWDDM_Install, PCI\VEN_8086&DEV_5692&SUBSYS_15361043&REV_43
+"Intel(R) Arc(TM) A370M Graphics" = WindowsWDDM_Install, PCI\VEN_8086&DEV_5693&SUBSYS_15361043&REV_43
+"Intel(R) Arc(TM) A350M Graphics" = WindowsWDDM_Install, PCI\VEN_8086&DEV_5694&SUBSYS_15361043&REV_43
+"Intel(R) Arc(TM) A570M Graphics" = WindowsWDDM_Install, PCI\VEN_8086&DEV_5696&SUBSYS_15361043&REV_43
+"Intel(R) Arc(TM) A530M Graphics" = WindowsWDDM_Install, PCI\VEN_8086&DEV_5697&SUBSYS_15361043&REV_43
+"Intel(R) Arc(TM) A770 Graphics" = WindowsWDDM_Install, PCI\VEN_8086&DEV_56A0&SUBSYS_15361043&REV_43
+"Intel(R) Arc(TM) A750 Graphics" = WindowsWDDM_Install, PCI\VEN_8086&DEV_56A1&SUBSYS_15361043&REV_43
+"Intel(R) Arc(TM) A580 Graphics" = WindowsWDDM_Install, PCI\VEN_8086&DEV_56A2&SUBSYS_15361043&REV_43
+"Intel(R) Arc(TM) A380 Graphics" = WindowsWDDM_Install, PCI\VEN_8086&DEV_56A5&SUBSYS_15361043&REV_43
+"Intel(R) Arc(TM) A310 Graphics" = WindowsWDDM_Install, PCI\VEN_8086&DEV_56A6&SUBSYS_15361043&REV_43
+"Intel(R) Arc(TM) A380E Graphics" = WindowsWDDM_Install, PCI\VEN_8086&DEV_56BA&SUBSYS_15361043&REV_43
+"Intel(R) Arc(TM) A310E Graphics" = WindowsWDDM_Install, PCI\VEN_8086&DEV_56BB&SUBSYS_15361043&REV_43
+"Intel(R) Arc(TM) A370E Graphics" = WindowsWDDM_Install, PCI\VEN_8086&DEV_56BC&SUBSYS_15361043&REV_43
+"Intel(R) Arc(TM) A350E Graphics" = WindowsWDDM_Install, PCI\VEN_8086&DEV_56BD&SUBSYS_15361043&REV_43
+"Intel(R) Arc(TM) A750E Graphics" = WindowsWDDM_Install, PCI\VEN_8086&DEV_56BE&SUBSYS_15361043&REV_43
+"Intel(R) Arc(TM) A580E Graphics" = WindowsWDDM_Install, PCI\VEN_8086&DEV_56BF&SUBSYS_15361043&REV_43
+"Intel(R) Arc(TM) B580 Graphics" = WindowsWDDM_Install, PCI\VEN_8086&DEV_E20B&SUBSYS_15361043&REV_43
+"Intel(R) Arc(TM) B570 Graphics" = WindowsWDDM_Install, PCI\VEN_8086&DEV_E20C&SUBSYS_15361043&REV_43
+"Intel(R) UHD Graphics 630" = WindowsWDDM_Install, PCI\VEN_8086&DEV_9BC5&SUBSYS_15361043&REV_43
+"Intel(R) UHD Graphics 610" = WindowsWDDM_Install, PCI\VEN_8086&DEV_9BA8&SUBSYS_15361043&REV_43
+"Intel(R) UHD Graphics P630" = WindowsWDDM_Install, PCI\VEN_8086&DEV_9BC6&SUBSYS_15361043&REV_43
+"Intel(R) UHD Graphics 605" = WindowsWDDM_Install, PCI\VEN_8086&DEV_2E18&SUBSYS_15361043&REV_43
+"Intel(R) UHD Graphics 600" = WindowsWDDM_Install, PCI\VEN_8086&DEV_2E12&SUBSYS_15361043&REV_43
+"Intel(R) Iris(R) Plus Graphics" = WindowsWDDM_Install, PCI\VEN_8086&DEV_8A5C&SUBSYS_15361043&REV_43
+"Intel(R) UHD Graphics" = WindowsWDDM_Install, PCI\VEN_8086&DEV_8A58&SUBSYS_15361043&REV_43
+
+[WindowsWDDM_Install]
+FeatureScore = F8
+Include = msdv.inf
+CopyFiles = WindowsWDDM.Miniport, WindowsWDDM.Display, WindowsWDDM.Display_wow64, WindowsWDDM.GL, WindowsWDDM.GL_wow64
+AddReg = WindowsWDDM_SoftwareDeviceSettings
+;todo: clear XPDM driver settings: DelReg = WindowsWDDM_RemoveDeviceSettings
+
+[WindowsWDDM.Miniport]
+WindowsWddm.sys
+
+[WindowsWDDM.Display]
+igdumdim64.dll,,,0x00004000
+VBoxNine.dll,,,0x00004000
+VBoxSVGA.dll,,,0x00004000
+VBoxICD.dll,,,0x00004000
+VBoxGL.dll,,,0x00004000
+
+[WindowsWDDM.Display_wow64]
+igdumdim-x86.dll,,,0x00004000
+VBoxNine-x86.dll,,,0x00004000
+VBoxSVGA-x86.dll,,,0x00004000
+VBoxICD-x86.dll,,,0x00004000
+VBoxGL-x86.dll,,,0x00004000
+
+[WindowsWDDM.GL]
+VBoxOGL.dll,,,0x00004000
+VBoxD3D9wddm.dll,,,0x00004000
+wined3dwddm.dll,,,0x00004000
+
+[WindowsWDDM.GL_wow64]
+VBoxOGL-x86.dll,,,0x00004000
+VBoxD3D9wddm-x86.dll,,,0x00004000
+wined3dwddm-x86.dll,,,0x00004000
+
+[WindowsWDDM_SoftwareDeviceSettings]
+HKR,, InstalledDisplayDrivers, %REG_MULTI_SZ%, igdumdim64
+HKR,, UserModeDriverName,      %REG_MULTI_SZ%, igdumdim64.dll
+HKR,, UserModeDriverNameWow,   %REG_MULTI_SZ%, igdumdim-x86.dll
+HKR,, OpenGLDriverName,    %REG_MULTI_SZ%, WindowsICD
+HKR,, OpenGLDriverNameWoW, %REG_MULTI_SZ%, WindowsICD-x86
+HKR,, OpenGLFlags,         %REG_DWORD%,    0x00000001
+HKR,, OpenGLFlagsWoW,      %REG_DWORD%,    0x00000001
+HKR,, OpenGLVersion,       %REG_DWORD%,    0x00000001
+HKR,, OpenGLVersionWoW,    %REG_DWORD%,    0x00000001
+HKR,, VgaCompatible, %REG_DWORD%, 0
+
+[WindowsWDDM_RegisterDlls]
+
+[WindowsWDDM_Install.Services]
+AddService=WindowsWddm, 0x00000002, WindowsWDDM_Service_Inst, WindowsWDDM_EventLog_Inst
+
+[WindowsWDDM_Service_Inst]
+ServiceType=1
+StartType=3
+ErrorControl=0
+LoadOrderGroup=Video
+ServiceBinary=%12%\WindowsWddm.sys
+
+[WindowsWDDM_EventLog_Inst]
+AddReg = WindowsWDDM_EventLog_AddReg
+
+[WindowsWDDM_EventLog_AddReg]
+HKR,,EventMessageFile,0x00020000,"%SystemRoot%\System32\IoLogMsg.dll;%SystemRoot%\System32\drivers\WindowsWddm.sys"
+HKR,,TypesSupported,0x00010001,7
+
+[SourceDisksNames]
+1 = %WindowsWDDM.Disk%,,,""
+
+[SourceDisksFiles]
+WindowsWddm.sys = 1
+igdumdim-x86.dll = 1
+VBoxNine-x86.dll = 1
+VBoxSVGA-x86.dll = 1
+VBoxICD-x86.dll = 1
+VBoxGL-x86.dll = 1
+igdumdim64.dll = 1
+VBoxNine.dll = 1
+VBoxSVGA.dll = 1
+VBoxICD.dll = 1
+VBoxGL.dll = 1
+VBoxOGL-x86.dll = 1
+VBoxOGL.dll = 1
+VBoxD3D9wddm-x86.dll = 1
+VBoxD3D9wddm.dll = 1
+wined3dwddm-x86.dll = 1
+wined3dwddm.dll = 1
+
+[Strings]
+REG_SZ = 0x00000000
+REG_MULTI_SZ = 0x00010000
+REG_EXPAND_SZ = 0x00020000
+REG_BINARY = 0x00000001
+REG_DWORD = 0x00010001
+
+WindowsWDDM.Disk = "Intel(R) HD Graphics Graphics Driver Disk"
+CompanyName = "Intel Corporation"
