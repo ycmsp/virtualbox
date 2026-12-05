@@ -43,3 +43,14 @@ Email:137879654@qq.com
 16:批量开关机
 
 <img width="1239" height="922" alt="222" src="https://github.com/user-attachments/assets/64b8b639-0560-4734-aaa4-025242c84f3d" />
+<img width="1966" height="1108" alt="image" src="https://github.com/user-attachments/assets/93ae5338-67c9-4b9a-94db-fc259a534f6d" />
+<img width="1802" height="1009" alt="image" src="https://github.com/user-attachments/assets/a3914b2e-f75f-4935-8216-a3c6ef43649a" />
+<img width="1798" height="1006" alt="image" src="https://github.com/user-attachments/assets/f900f59b-d08c-442b-bbae-a8e91d07bac1" />
+<img width="1799" height="1016" alt="image" src="https://github.com/user-attachments/assets/b196813a-9fac-4c6d-b760-899eb088acc4" />
+<img width="1804" height="1008" alt="image" src="https://github.com/user-attachments/assets/86f787a4-22fa-4495-af91-45aa87262eca" />
+
+
+
+
+
+
