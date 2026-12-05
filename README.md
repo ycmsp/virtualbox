@@ -2,7 +2,7 @@
 VirtualBox virtualization detection bypass and custom development
 
 
-官网:https://soft.jiasu7.top
+官网:https:/vmquxunihua.com/bbs
 
 Chat-Online:https://pan.jiasu7.top/u/1
 
