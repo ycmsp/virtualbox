@@ -6,7 +6,7 @@ VirtualBox virtualization detection bypass and custom development
 
 Chat-Online:https://pan.jiasu7.top/u/1
 
-QQ：137879654，QQ群：1061911185
+QQ：137879654，QQ群：1061911185 ，群内有一键全功能编译器，可一键傻瓜化编译
 
 Email:137879654@qq.com
 
