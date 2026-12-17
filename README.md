@@ -10,6 +10,18 @@ QQ：137879654，QQ群：1061911185 ，群内有一键全功能编译器，可�
 
 Email:137879654@qq.com
 
+成品下载:
+天翼网盘
+https://cloud.189.cn/web/share?code=VjyMjymU3U3q
+提取码:p9wk
+
+百度云盘
+https://pan.baidu.com/s/1gM2D3-rK-vLna0A1Mst_kA
+提取码:fyvm
+
+google drive
+https://drive.google.com/drive/folders/1tW_KbRmMAUQg7mrbWIIfVmJOUVPrs623?usp=sharing
+
 1:支持DX9 11.1 3D加速,完整去虚拟化
 
 2:支持仿真显示器,最高支持240HZ刷新率
