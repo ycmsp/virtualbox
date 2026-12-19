@@ -10,6 +10,9 @@ QQ：137879654，QQ群：1061911185 ，群内有一键全功能编译器，可�
 
 Email:137879654@qq.com
 
+
+
+
 成品下载:
 
 天翼网盘
@@ -22,6 +25,10 @@ https://pan.baidu.com/s/1gM2D3-rK-vLna0A1Mst_kA
 
 google drive
 https://drive.google.com/drive/folders/1tW_KbRmMAUQg7mrbWIIfVmJOUVPrs623?usp=sharing
+
+
+
+
 
 1:支持DX9 11.1 3D加速,完整去虚拟化
 
